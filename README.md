@@ -1,66 +1,76 @@
 
-# Python Automation Project
+# Blinkit – Grocery Shopping Website
 
-## Overview
-A Python-based automation project designed to reduce repetitive manual work and improve productivity.
+## Project Overview
+
+Blinkit is a grocery shopping website frontend project inspired by the Blinkit online grocery delivery platform.
+
+The project provides a simple and attractive interface for browsing grocery products, including dairy products, fruits, vegetables, snacks and daily essentials.
+
+This project was developed to practise frontend web development using HTML, CSS and Bootstrap.
 
 ## Features
-- Automates repetitive tasks.
-- Processes files and data efficiently.
-- Reduces manual effort.
-- Simple and easy-to-use Python code.
+
+- Responsive navigation bar
+- Grocery category sections
+- Product cards with images and prices
+- Product browsing layout
+- Responsive grid system
+- Attractive homepage banner
+- Mobile-friendly design
 
 ## Technologies Used
-- Python
-- Pandas
-- OpenPyXL
-- CSV
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- Visual Studio Code
 
 ## Project Structure
 
 ```text
-python-automation/
+Blinkit/
 │
-├── main.py
-├── README.md
-├── requirements.txt
-├── input/
-└── output/
+├── index.html
+├── style.css
+├── images/
+│   ├── hero-banner.jpg
+│   └── products/
+│
+└── README.md
 ```
 
-## Installation
+## How to Run the Project
 
-1. Clone the repository:
+1. Clone this repository:
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
 
-2. Navigate to the project:
+2. Open the project folder in Visual Studio Code.
 
-```bash
-cd python-automation
-```
+3. Open `index.html` in your browser.
 
-3. Install dependencies:
+   Alternatively, use the Live Server extension in VS Code.
 
-```bash
-pip install -r requirements.txt
-```
+## Screenshots
 
-## Usage
+Add screenshots of your website homepage and product sections here.
 
-Run the Python script:
+## Learning Outcomes
 
-```bash
-python main.py
-```
-
-## Sample Output
-Add screenshots or sample output files here.
+- Understanding HTML page structure.
+- Working with Bootstrap containers, rows and columns.
+- Creating responsive product cards.
+- Using images and styling website sections.
+- Improving frontend development skills.
 
 ## Author
-Aiman Zuha
 
-## License
-This project is available for educational and portfolio purposes.
+**Aiman Zuha**
+
+## Disclaimer
+
+This is an educational frontend practice project inspired by Blinkit. It is not affiliated with or endorsed by Blinkit.
+
